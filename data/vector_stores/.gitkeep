@@ -1,0 +1,2 @@
+# FAISS vector stores (knowledge_base/ and long_term_memory/) are generated
+# on first run. They are git-ignored; this file keeps the folder in the repo.
